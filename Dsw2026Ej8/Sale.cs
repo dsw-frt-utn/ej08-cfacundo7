@@ -4,7 +4,22 @@ using System.Text;
 
 namespace Dsw2026Ej8
 {
-    internal class Sale
+    public class Sale
     {
+        public decimal Amount { get; set; }
+
+        public Sale () { }
+
+        public Sale(decimal amount)
+        {
+            Amount = amount;
+        }
+
+        public virtual decimal CalculateTotal()
+        {
+             return Amount;
+        }
+
+
     }
 }

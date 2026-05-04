@@ -4,7 +4,17 @@ using System.Text;
 
 namespace Dsw2026Ej8
 {
-    internal class RetailSale
+    public class RetailSale : Sale
     {
+        public RetailSale() { }
+
+        public RetailSale(decimal amount) : base(amount)
+        {
+        }
+
+        public override decimal CalculateTotal()
+        {
+            return Amount;
+        }
     }
 }
