@@ -6,7 +6,7 @@ namespace Dsw2026Ej8
 {
     public class Product
     {
-        public string Description {  get; set; }
+        public string Description { get; set; }
 
         public Product()
         {
@@ -18,8 +18,10 @@ namespace Dsw2026Ej8
             Description = description;
         }
 
-        public void CambioDescription(string newDescription) {
-         
-        Description = newDescription;
+        public void CambioDescription(string newDescription)
+        {
+
+            Description = newDescription;
         }
+    }
 }
